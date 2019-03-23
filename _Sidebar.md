@@ -1,1 +1,1 @@
-## [软件简介](https://github.com/ffywhxf/trilium/wiki/软件截图)
+### [软件简介](https://github.com/ffywhxf/trilium/wiki/软件截图)
